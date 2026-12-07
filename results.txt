@@ -1,0 +1,6 @@
+R2 train: 0.4565
+R2 test (accuracy): 0.4429
+MAE: 0.6686
+RMSE: 0.8345
+Example features: [[24.5, 1.0, 0.0, 0.0, 1.0, 4.0]]
+Predicted tip: 3.7374
